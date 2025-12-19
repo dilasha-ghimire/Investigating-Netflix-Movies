@@ -1,6 +1,6 @@
 # Investigating Netflix Movies 🎬
 
-This project is based on a **DataCamp exploratory data analysis project** that explores Netflix movie dataset. The objective is to uncover insights about movies from a particular decade by analyzing trends in release years, durations, genres, and overall content patterns available on Netflix.
+This project is based on a **DataCamp exploratory data analysis project** that explores Netflix movie data for a production company. The objective is to uncover insights about movies from a particular decade by analyzing trends in release years, durations, genres, and overall content patterns available on Netflix.
 
 ## 📊 Dataset
 
